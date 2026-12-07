@@ -1,4 +1,18 @@
 - comments: ''
+  finish: '2026-12-06T17:00:00+00:00'
+  position: 146
+  start: '2026-12-05T05:00:00+00:00'
+  team_name: libbabel.so
+  title: bi0sCTF 2026
+  weight: 79.51
+- comments: ''
+  finish: '2026-12-06T18:00:00+00:00'
+  position: 467
+  start: '2026-12-04T10:00:00+00:00'
+  team_name: libbabel.so
+  title: TUCTF 2026
+  weight: 0
+- comments: ''
   finish: '2026-11-14T05:00:00+00:00'
   position: 33
   start: '2026-11-12T17:00:00+00:00'

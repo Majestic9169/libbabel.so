@@ -280,3 +280,13 @@ HITCON-CTF-2026:
   position: 515
   team_name: libbabel.so
   comments: ''
+bi0sCTF-2026:
+  ctftime_id: 3480
+  position: 146
+  team_name: libbabel.so
+  comments: ''
+TUCTF-2026:
+  ctftime_id: 3518
+  position: 467
+  team_name: libbabel.so
+  comments: ''
